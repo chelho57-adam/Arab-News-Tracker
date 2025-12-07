@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아랍 뉴스 트래커 - Arab News Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 로딩 페이지 -->
+    <div class="loading-page" id="loadingPage">
+        <div class="loading-content">
+            <div class="loading-logo-container">
+                <img src="images/logo.png" alt="Arab News Tracker Logo" class="loading-logo">
+            </div>
+            <h1 class="loading-title">Arab News Tracker</h1>
+            <h2 class="loading-subtitle">아랍 뉴스 트래커</h2>
+            <div class="loading-message" id="loadingMessage">아랍권의 뉴스를 가져오고 있는 중입니다...</div>
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+            </div>
+            <div class="loading-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="loadingProgressFill"></div>
+                </div>
+                <div class="progress-text" id="loadingProgressText">0%</div>
+            </div>
+            <div class="loading-details" id="loadingDetails"></div>
+        </div>
+    </div>
+
+    <!-- 메인 콘텐츠 (로딩 완료 후 표시) -->
+    <div class="main-content" id="mainContent" style="display: none;">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="Arab News Tracker Logo" class="logo-image">
+                    <h1 class="logo">Arab News Tracker</h1>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Banner -->
+        <section class="banner">
+            <div class="container">
+                <h2 class="banner-title">아랍 세계의 최신 뉴스를 추적하세요</h2>
+                <p class="banner-subtitle">17개 아랍 국가의 뉴스, 이슈, 기업 정보를 한눈에 확인하세요</p>
+            </div>
+        </section>
+
+        <!-- Section 1: 국가 선택 -->
+        <section class="section section-1">
+            <div class="container">
+                <h2 class="section-title">아랍 17개국 선택</h2>
+                <div class="countries-grid" id="countriesGrid">
+                    <!-- 국가 버튼들이 동적으로 생성됩니다 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 국가별 상세 페이지 (모달) -->
+        <div class="modal" id="countryModal">
+            <div class="modal-content">
+                <span class="close" id="closeModal">&times;</span>
+                <h2 id="modalCountryName"></h2>
+                
+                <div class="country-details">
+                    <div class="detail-section">
+                        <h3>가장 많이 언급된 기업 Top 5</h3>
+                        <div class="top-list" id="modalCompanies"></div>
+                    </div>
+                    
+                    <div class="detail-section">
+                        <h3>주요 사회 이슈</h3>
+                        <div class="top-list" id="modalKeywords"></div>
+                    </div>
+                    
+                    <div class="detail-section">
+                        <h3>최근 1개월 뉴스</h3>
+                        <div class="news-list" id="modalNews"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2: 전체 아랍권 통합 데이터 -->
+        <section class="section section-2">
+            <div class="container">
+                <div class="overall-data">
+                    <div class="overall-item">
+                        <h2 class="section-title">아랍권 전체 가장 많이 언급된 기업 Top 5</h2>
+                        <div class="top-list" id="overallCompanies"></div>
+                    </div>
+                    
+                    <div class="overall-item">
+                        <h2 class="section-title">아랍권 전체 주요 사회 이슈</h2>
+                        <div class="top-list" id="overallKeywords"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: 주요 국가 이슈 -->
+        <section class="section section-3">
+            <div class="container">
+                <h2 class="section-title">주요 국가별 주요 이슈</h2>
+                <div class="major-issues" id="majorIssues">
+                    <!-- 주요 국가 이슈가 동적으로 생성됩니다 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2025 Arab News Tracker</p>
+                <div class="footer-links">
+                    <a href="#">개인정보처리방침</a>
+                    <a href="#">이용약관</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
