@@ -553,17 +553,13 @@ body {
 .issue-title {
     font-size: 18px;
     font-weight: 600;
-    color: #4a90e2;
+    color: #4a6556;
     margin-bottom: 10px;
-}
-
-.issue-title a {
-    color: #4a90e2;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
-.issue-title a:hover {
+.issue-title:hover {
     color: #88d8a3;
     text-decoration: underline;
 }
